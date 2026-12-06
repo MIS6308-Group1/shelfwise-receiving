@@ -8,7 +8,7 @@ h2{font-size:21px}h3{font-size:17px}
 .bar{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:var(--navy);color:#fff;padding:10px max(3vw,14px)}
 .brand{display:flex;align-items:center;gap:10px}.brand small{display:block;color:#d8c9a8;font-size:12px}
 .mark{width:34px;height:34px;border-radius:8px;background:var(--gold);display:grid;place-items:center;font:700 18px Georgia,serif}
-.menu{display:flex;gap:4px;flex-wrap:wrap}.menu span{padding:7px 12px;border-radius:6px;color:#c9d3df;font-size:14px}.menu .on{background:rgba(255,255,255,.12);color:#fff;font-weight:600}
+.menu{display:flex;gap:4px;flex-wrap:wrap}.menu span{padding:7px 12px;border-radius:6px;color:#c9d3df;font-size:14px}.menu .on{background:rgba(255,255,255,.12);color:#fff;font-weight:600}.menu .off{color:#8a99ad;opacity:.55;cursor:not-allowed}
 .who{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:#e8e2d6}.dot{width:4px;height:4px;border-radius:50%;background:var(--gold)}
 .note{background:var(--beige);border-bottom:1px solid var(--line);padding:8px max(3vw,14px);font-size:13px;color:#5a4a2c}
 .link{background:none;border:0;color:var(--navy);text-decoration:underline;font:inherit;cursor:pointer;padding:6px}
