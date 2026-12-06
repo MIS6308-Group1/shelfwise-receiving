@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelfwise Receiving</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark">S</span><div><b>Shelfwise Intelligence</b><small>Hartwell &amp; Season · H&amp;S Store 0147 (STR-0147)</small></div></div>
+  <nav class="menu"><span>Dashboard</span><span>Approvals</span><span class="on">Receiving</span><span>Tasks</span><span>Rules</span></nav>
+  <div class="who"><span id="clock">9 Dec 2026, 08:40</span><span class="dot"></span><span>Store Manager · SM-0147</span></div>
+</header>
+
+<div class="note" id="note">Sample data from the project report. Use Case 5: Receive and Inspect Shipment, built from Sections 11 to 15. <span id="mode"></span>
+  <button class="link" id="reset">Reset sample data</button></div>
+
+<section class="howto" aria-label="How to try it">
+  <h2>How to try it</h2>
+  <ol>
+    <li>Click <b>Receive</b> next to shipment notice <b>ASN-LSD-77812</b> from Lone Star Denim Co.</li>
+    <li>Enter <b>Counted 21</b> and <b>Damaged 1</b>, then click <b>Submit inspection</b>.</li>
+    <li>On the discrepancy, keep <b>Request credit</b> and click <b>Approve action</b>.</li>
+  </ol>
+  <p>Then open the <b>Sequence</b> tab to see messages 1 to 22 of Figure 11, and the <b>Database</b> tab to see the Section 13 tables. The other shipments show sample inspection and a store transfer. <b>Reset sample data</b> starts again.</p>
+</section>
+
+<main class="wrap">
+  <section class="col main">
+    <div class="card">
+      <h2>Receive a shipment</h2>
+      <p class="muted">Scan the shipment document (ASN, purchase order or transfer number), or pick one that is on its way.</p>
+      <form id="scanForm" class="scan"><input id="scanInput" placeholder="Scan or type: ASN-LSD-77812" autocomplete="off" aria-label="Shipment reference"><button class="btn p">Scan</button></form>
+      <div id="scanMsg" class="msg" role="status"></div>
+      <div id="inbound"></div>
+      <div class="key"><span><b>PO</b> purchase order</span><span><b>ASN</b> advance shipment notice (the supplier's "goods are on the way" message)</span><span><b>Item code</b> style-color-size-fit</span><span><b>SUP</b> supplier</span><span><b>STR</b> store</span><span><b>IT</b> transfer between stores</span><span><b>RC</b> receiving record</span><span><b>SR</b> release to storage</span></div>
+    </div>
+    <div id="receipts"></div>
+  </section>
+
+  <aside class="col side">
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="trace">Sequence</button><button class="tab" data-tab="audit">Audit log</button>
+      <button class="tab" data-tab="db">Database</button><button class="tab" data-tab="alerts">Alerts</button>
+    </div>
+    <div class="card panel" id="panel"></div>
+  </aside>
+</main>
+
+<footer class="foot">Project report Section 16 · Methods 1 and 2 of Section 15 run as written · messages numbered as in Figure 11 · tables and columns as in Section 13</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

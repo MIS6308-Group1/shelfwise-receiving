@@ -1,0 +1,14 @@
+{
+  "name": "shelfwise-receiving",
+  "version": "1.0.0",
+  "description": "Shelfwise Intelligence: Use Case 5, Receive and Inspect Shipment (project report, Section 16)",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "test": "node --no-warnings --test tests/receiving.test.js",
+    "schema": "node --no-warnings scripts/write-schema.js",
+    "build-demo": "node scripts/build-demo.js"
+  },
+  "private": true
+}
